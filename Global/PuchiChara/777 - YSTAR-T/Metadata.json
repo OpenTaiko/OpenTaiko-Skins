@@ -1,0 +1,15 @@
+{
+	"name" : {
+		"strings": {
+			"default": "YSTAR-T",
+			"ru": "ЙСТАР-Т"
+		}
+	},
+    "rarity": "Rare",
+	"author": {
+		"strings": {
+			"default": "Channel",
+			"ru": "Канал"
+		}
+	}
+}
